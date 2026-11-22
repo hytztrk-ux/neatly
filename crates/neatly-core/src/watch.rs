@@ -52,6 +52,8 @@ impl Default for WatchOptions {
 
 type Signature = (u64, Option<SystemTime>);
 
+const STARTUP_REPLAY_GRACE: Duration = Duration::from_secs(3);
+
 struct Pending {
     last_change: Instant,
     signature: Option<Signature>,
@@ -92,6 +94,12 @@ impl Engine {
             return Err(Error::NothingToWatch);
         }
 
+        // FSEvents on macOS replays events for files written shortly before the stream
+        // was opened. During a short grace period, events for files last modified before
+        // we started are dropped, so files that were already there stay where they are.
+        let started_at = SystemTime::now();
+        let replay_until = Instant::now() + STARTUP_REPLAY_GRACE;
+
         let (tx, rx) = mpsc::channel();
         let mut watcher = notify::recommended_watcher(move |res| {
             let _ = tx.send(res);
@@ -126,7 +134,12 @@ impl Engine {
                             ) {
                                 for p in event.paths {
                                     let sig = signature(&p);
-                                    if sig.is_none() {
+                                    let Some((_, modified)) = sig else {
+                                        continue;
+                                    };
+                                    if Instant::now() < replay_until
+                                        && modified.is_some_and(|m| m < started_at)
+                                    {
                                         continue;
                                     }
                                     pending.insert(
