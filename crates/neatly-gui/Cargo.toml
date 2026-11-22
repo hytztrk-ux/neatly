@@ -1,0 +1,22 @@
+[package]
+name = "neatly-gui"
+description = "Desktop GUI for neatly, the safe rule-based file organizer"
+readme = "../../README.md"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+homepage.workspace = true
+keywords.workspace = true
+categories = ["gui", "filesystem"]
+
+[[bin]]
+name = "neatly-gui"
+path = "src/main.rs"
+
+[dependencies]
+neatly-core.workspace = true
+eframe.workspace = true
+rfd.workspace = true

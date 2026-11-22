@@ -1,0 +1,41 @@
+[workspace]
+resolver = "3"
+members = ["crates/neatly-core", "crates/neatly-cli", "crates/neatly-gui"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+license = "MIT"
+authors = ["The neatly contributors"]
+repository = "https://github.com/hytztrk-ux/neatly"
+homepage = "https://github.com/hytztrk-ux/neatly"
+keywords = ["files", "organizer", "downloads", "automation", "cleanup"]
+categories = ["command-line-utilities", "filesystem"]
+
+[workspace.dependencies]
+neatly-core = { path = "crates/neatly-core", version = "0.1.0" }
+chrono = { version = "0.4", default-features = false, features = ["clock", "std", "serde"] }
+dirs = "7"
+dunce = "1"
+globset = "0.4"
+notify = "9"
+regex = "1"
+same-file = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+toml = "1"
+trash = "5"
+walkdir = "2"
+clap = { version = "4", features = ["derive", "env", "wrap_help"] }
+anyhow = "1"
+ctrlc = { version = "3", features = ["termination"] }
+tempfile = "3"
+eframe = { version = "0.37", default-features = false, features = ["accesskit", "clipboard", "default_fonts", "glow", "links", "wayland", "x11"] }
+rfd = "0.18"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="959" height="887" viewBox="0 0 959 887" role="img" aria-label="neatly">
+<rect x="0.5" y="0.5" width="958" height="886" rx="10" fill="#161b22" stroke="#30363d"/>
+<circle cx="22" cy="20" r="6" fill="#4b5563"/><circle cx="42" cy="20" r="6" fill="#4b5563"/><circle cx="62" cy="20" r="6" fill="#4b5563"/>
+<text x="479.5" y="25" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13">neatly</text>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" xml:space="preserve">
+<text x="20" y="52"><tspan fill="#7ee2a8" font-weight="700">$</tspan><tspan fill="#d7dde4"> neatly run</tspan></text>
+<text x="20" y="90"><tspan fill="#d7dde4" font-weight="700">Invoices</tspan></text>
+<text x="20" y="109"><tspan fill="#d7dde4">  </tspan><tspan fill="#7ee2a8">moved   </tspan><tspan fill="#d7dde4"> ~/Downloads/fatura-ekim-2026.pdf</tspan></text>
+<text x="20" y="128"><tspan fill="#d7dde4">           </tspan><tspan fill="#d7dde4" fill-opacity="0.6">-&gt;</tspan><tspan fill="#d7dde4"> ~/Documents/Invoices/2026/fatura-ekim-2026.pdf</tspan></text>
+<text x="20" y="147"><tspan fill="#d7dde4">  </tspan><tspan fill="#7ee2a8">moved   </tspan><tspan fill="#d7dde4"> ~/Downloads/receipt-hotel-izmir.pdf</tspan></text>
+<text x="20" y="166"><tspan fill="#d7dde4">           </tspan><tspan fill="#d7dde4" fill-opacity="0.6">-&gt;</tspan><tspan fill="#d7dde4"> ~/Documents/Invoices/2026/receipt-hotel-izmir.pdf</tspan></text>
+<text x="20" y="204"><tspan fill="#d7dde4" font-weight="700">Screenshots</tspan></text>
+<text x="20" y="223"><tspan fill="#d7dde4">  </tspan><tspan fill="#7ee2a8">moved   </tspan><tspan fill="#d7dde4"> ~/Desktop/Screenshot 2026-11-20 at 10.15.png</tspan></text>
+<text x="20" y="242"><tspan fill="#d7dde4">           </tspan><tspan fill="#d7dde4" fill-opacity="0.6">-&gt;</tspan><tspan fill="#d7dde4"> ~/Pictures/Screenshots/2026-11/Screenshot 2026-11-20 at 10.15.png</tspan></text>
+<text x="20" y="261"><tspan fill="#d7dde4">  </tspan><tspan fill="#7ee2a8">moved   </tspan><tspan fill="#d7dde4"> ~/Desktop/Screenshot 2026-11-21 at 16.02.png</tspan></text>
+<text x="20" y="280"><tspan fill="#d7dde4">           </tspan><tspan fill="#d7dde4" fill-opacity="0.6">-&gt;</tspan><tspan fill="#d7dde4"> ~/Pictures/Screenshots/2026-11/Screenshot 2026-11-21 at 16.02.png</tspan></text>
+<text x="20" y="318"><tspan fill="#d7dde4" font-weight="700">Old installers</tspan></text>
+<text x="20" y="337"><tspan fill="#d7dde4">  </tspan><tspan fill="#f2c46d">trashed </tspan><tspan fill="#d7dde4"> ~/Downloads/setup-photoeditor-2.3.exe</tspan></text>
+<text x="20" y="375"><tspan fill="#d7dde4" font-weight="700">Sort the rest</tspan></text>
+<text x="20" y="394"><tspan fill="#d7dde4">  </tspan><tspan fill="#7ee2a8">moved   </tspan><tspan fill="#d7dde4"> ~/Downloads/holiday-bodrum.jpg</tspan></text>
+<text x="20" y="413"><tspan fill="#d7dde4">           </tspan><tspan fill="#d7dde4" fill-opacity="0.6">-&gt;</tspan><tspan fill="#d7dde4"> ~/Downloads/Sorted/images/holiday-bodrum.jpg</tspan></text>
+<text x="20" y="432"><tspan fill="#d7dde4">  </tspan><tspan fill="#7ee2a8">moved   </tspan><tspan fill="#d7dde4"> ~/Downloads/meeting-notes.txt</tspan></text>
+<text x="20" y="451"><tspan fill="#d7dde4">           </tspan><tspan fill="#d7dde4" fill-opacity="0.6">-&gt;</tspan><tspan fill="#d7dde4"> ~/Downloads/Sorted/documents/meeting-notes.txt</tspan></text>
+<text x="20" y="470"><tspan fill="#d7dde4">  </tspan><tspan fill="#7ee2a8">moved   </tspan><tspan fill="#d7dde4"> ~/Downloads/podcast-ep42.mp3</tspan></text>
+<text x="20" y="489"><tspan fill="#d7dde4">           </tspan><tspan fill="#d7dde4" fill-opacity="0.6">-&gt;</tspan><tspan fill="#d7dde4"> ~/Downloads/Sorted/audio/podcast-ep42.mp3</tspan></text>
+<text x="20" y="508"><tspan fill="#d7dde4">  </tspan><tspan fill="#7ee2a8">moved   </tspan><tspan fill="#d7dde4"> ~/Downloads/project-backup.zip</tspan></text>
+<text x="20" y="527"><tspan fill="#d7dde4">           </tspan><tspan fill="#d7dde4" fill-opacity="0.6">-&gt;</tspan><tspan fill="#d7dde4"> ~/Downloads/Sorted/archives/project-backup.zip</tspan></text>
+<text x="20" y="565"><tspan fill="#7ee2a8">9 done, 0 skipped, 0 failed.</tspan></text>
+<text x="20" y="584"><tspan fill="#d7dde4" fill-opacity="0.6">Journal: ~/.local/share/neatly/journal/run-20261122-210228.846.jsonl. Run `neatly undo` to reverse this run.</tspan></text>
+<text x="20" y="622"><tspan fill="#7ee2a8" font-weight="700">$</tspan><tspan fill="#d7dde4"> find Downloads Desktop Documents Pictures -type f | sort</tspan></text>
+<text x="20" y="641"><tspan fill="#d7dde4">Desktop/todo.txt</tspan></text>
+<text x="20" y="660"><tspan fill="#d7dde4">Documents/Invoices/2026/fatura-ekim-2026.pdf</tspan></text>
+<text x="20" y="679"><tspan fill="#d7dde4">Documents/Invoices/2026/receipt-hotel-izmir.pdf</tspan></text>
+<text x="20" y="698"><tspan fill="#d7dde4">Downloads/Sorted/archives/project-backup.zip</tspan></text>
+<text x="20" y="717"><tspan fill="#d7dde4">Downloads/Sorted/audio/podcast-ep42.mp3</tspan></text>
+<text x="20" y="736"><tspan fill="#d7dde4">Downloads/Sorted/documents/meeting-notes.txt</tspan></text>
+<text x="20" y="755"><tspan fill="#d7dde4">Downloads/Sorted/images/holiday-bodrum.jpg</tspan></text>
+<text x="20" y="774"><tspan fill="#d7dde4">Downloads/keep-passport-scan.pdf</tspan></text>
+<text x="20" y="793"><tspan fill="#d7dde4">Downloads/ubuntu-24.04.iso.part</tspan></text>
+<text x="20" y="812"><tspan fill="#d7dde4">Downloads/vscode-1.95.deb</tspan></text>
+<text x="20" y="831"><tspan fill="#d7dde4">Pictures/Screenshots/2026-11/Screenshot 2026-11-20 at 10.15.png</tspan></text>
+<text x="20" y="850"><tspan fill="#d7dde4">Pictures/Screenshots/2026-11/Screenshot 2026-11-21 at 16.02.png</tspan></text>
+</g></svg>

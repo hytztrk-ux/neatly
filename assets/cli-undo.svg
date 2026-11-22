@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="942" height="640" viewBox="0 0 942 640" role="img" aria-label="neatly">
+<rect x="0.5" y="0.5" width="941" height="639" rx="10" fill="#161b22" stroke="#30363d"/>
+<circle cx="22" cy="20" r="6" fill="#4b5563"/><circle cx="42" cy="20" r="6" fill="#4b5563"/><circle cx="62" cy="20" r="6" fill="#4b5563"/>
+<text x="471.0" y="25" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13">neatly</text>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" xml:space="preserve">
+<text x="20" y="52"><tspan fill="#7ee2a8" font-weight="700">$</tspan><tspan fill="#d7dde4"> neatly undo</tspan></text>
+<text x="20" y="71"><tspan fill="#d7dde4" font-weight="700">Undoing the run recorded in ~/.local/share/neatly/journal/run-20261122-210228.846.undone.jsonl</tspan></text>
+<text x="20" y="90"><tspan fill="#d7dde4">  </tspan><tspan fill="#7ee2a8">restored</tspan><tspan fill="#d7dde4"> ~/Downloads/project-backup.zip</tspan></text>
+<text x="20" y="109"><tspan fill="#d7dde4">           </tspan><tspan fill="#d7dde4" fill-opacity="0.6">&lt;-</tspan><tspan fill="#d7dde4"> ~/Downloads/Sorted/archives/project-backup.zip</tspan></text>
+<text x="20" y="128"><tspan fill="#d7dde4">  </tspan><tspan fill="#7ee2a8">restored</tspan><tspan fill="#d7dde4"> ~/Downloads/podcast-ep42.mp3</tspan></text>
+<text x="20" y="147"><tspan fill="#d7dde4">           </tspan><tspan fill="#d7dde4" fill-opacity="0.6">&lt;-</tspan><tspan fill="#d7dde4"> ~/Downloads/Sorted/audio/podcast-ep42.mp3</tspan></text>
+<text x="20" y="166"><tspan fill="#d7dde4">  </tspan><tspan fill="#7ee2a8">restored</tspan><tspan fill="#d7dde4"> ~/Downloads/meeting-notes.txt</tspan></text>
+<text x="20" y="185"><tspan fill="#d7dde4">           </tspan><tspan fill="#d7dde4" fill-opacity="0.6">&lt;-</tspan><tspan fill="#d7dde4"> ~/Downloads/Sorted/documents/meeting-notes.txt</tspan></text>
+<text x="20" y="204"><tspan fill="#d7dde4">  </tspan><tspan fill="#7ee2a8">restored</tspan><tspan fill="#d7dde4"> ~/Downloads/holiday-bodrum.jpg</tspan></text>
+<text x="20" y="223"><tspan fill="#d7dde4">           </tspan><tspan fill="#d7dde4" fill-opacity="0.6">&lt;-</tspan><tspan fill="#d7dde4"> ~/Downloads/Sorted/images/holiday-bodrum.jpg</tspan></text>
+<text x="20" y="242"><tspan fill="#d7dde4">  </tspan><tspan fill="#7ee2a8">restored</tspan><tspan fill="#d7dde4"> ~/Desktop/Screenshot 2026-11-21 at 16.02.png</tspan></text>
+<text x="20" y="261"><tspan fill="#d7dde4">           </tspan><tspan fill="#d7dde4" fill-opacity="0.6">&lt;-</tspan><tspan fill="#d7dde4"> ~/Pictures/Screenshots/2026-11/Screenshot 2026-11-21 at 16.02.png</tspan></text>
+<text x="20" y="280"><tspan fill="#d7dde4">  </tspan><tspan fill="#7ee2a8">restored</tspan><tspan fill="#d7dde4"> ~/Desktop/Screenshot 2026-11-20 at 10.15.png</tspan></text>
+<text x="20" y="299"><tspan fill="#d7dde4">           </tspan><tspan fill="#d7dde4" fill-opacity="0.6">&lt;-</tspan><tspan fill="#d7dde4"> ~/Pictures/Screenshots/2026-11/Screenshot 2026-11-20 at 10.15.png</tspan></text>
+<text x="20" y="318"><tspan fill="#d7dde4">  </tspan><tspan fill="#7ee2a8">restored</tspan><tspan fill="#d7dde4"> ~/Downloads/receipt-hotel-izmir.pdf</tspan></text>
+<text x="20" y="337"><tspan fill="#d7dde4">           </tspan><tspan fill="#d7dde4" fill-opacity="0.6">&lt;-</tspan><tspan fill="#d7dde4"> ~/Documents/Invoices/2026/receipt-hotel-izmir.pdf</tspan></text>
+<text x="20" y="356"><tspan fill="#d7dde4">  </tspan><tspan fill="#7ee2a8">restored</tspan><tspan fill="#d7dde4"> ~/Downloads/fatura-ekim-2026.pdf</tspan></text>
+<text x="20" y="375"><tspan fill="#d7dde4">           </tspan><tspan fill="#d7dde4" fill-opacity="0.6">&lt;-</tspan><tspan fill="#d7dde4"> ~/Documents/Invoices/2026/fatura-ekim-2026.pdf</tspan></text>
+<text x="20" y="394"><tspan fill="#d7dde4">  </tspan><tspan fill="#f2c46d">note    </tspan><tspan fill="#d7dde4"> ~/Downloads/setup-photoeditor-2.3.exe  </tspan><tspan fill="#f2c46d">was moved to the trash; restore it from your recycle bin</tspan></text>
+<text x="20" y="432"><tspan fill="#7ee2a8">8 restored, 0 copies removed, 1 not restorable by neatly, 0 failed.</tspan></text>
+<text x="20" y="470"><tspan fill="#7ee2a8" font-weight="700">$</tspan><tspan fill="#d7dde4"> ls Downloads Desktop</tspan></text>
+<text x="20" y="489"><tspan fill="#d7dde4">Desktop:</tspan></text>
+<text x="20" y="508"><tspan fill="#d7dde4">&#x27;Screenshot 2026-11-20 at 10.15.png&#x27;  &#x27;Screenshot 2026-11-21 at 16.02.png&#x27;   todo.txt</tspan></text>
+<text x="20" y="546"><tspan fill="#d7dde4">Downloads:</tspan></text>
+<text x="20" y="565"><tspan fill="#d7dde4">fatura-ekim-2026.pdf    meeting-notes.txt   receipt-hotel-izmir.pdf</tspan></text>
+<text x="20" y="584"><tspan fill="#d7dde4">holiday-bodrum.jpg      podcast-ep42.mp3    ubuntu-24.04.iso.part</tspan></text>
+<text x="20" y="603"><tspan fill="#d7dde4">keep-passport-scan.pdf  project-backup.zip  vscode-1.95.deb</tspan></text>
+</g></svg>

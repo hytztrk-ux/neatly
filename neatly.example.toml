@@ -1,0 +1,95 @@
+# neatly configuration
+# =====================
+#
+# neatly tidies folders according to the rules below. Rules are checked from top to
+# bottom and the FIRST rule that matches a file wins; later rules never see that file.
+#
+#   neatly plan       show what would happen (changes nothing)
+#   neatly run        do it (every change is written to an undo journal)
+#   neatly undo       put everything from the last run back
+#   neatly watch      keep running and tidy new files as they arrive
+#
+# Paths may start with ~ and may use environment variables ($VAR, ${VAR} or %VAR%).
+# Sizes: 500, 10KB, 25MB, 1.5GiB ...   Durations: 90m, 12h, 30d, 2w, 6mo, 1y ...
+#
+# Destination and rename_to templates understand these placeholders:
+#   {year} {month} {day} {hour} {minute} {date}   from the file's date (see date_field)
+#   {name} file name without extension, {ext} extension, {filename} full name
+#   {kind} images / documents / archives / installers / audio / video / other
+#   {rule} the rule's name
+# A relative destination is resolved inside the source folder the file was found in.
+
+[settings]
+# Seconds a new file must stay unchanged before `neatly watch` touches it.
+settle_seconds = 3
+# Hidden files (names starting with a dot) are ignored unless this is true.
+include_hidden = false
+# Where undo journals are kept. Defaults to your platform's local data folder.
+# journal_dir = "~/.local/share/neatly/journal"
+# Extensions that are never touched, in addition to built-in ones such as
+# .crdownload, .part and .tmp (downloads in progress).
+# ignore_extensions = ["torrent"]
+
+# Keep anything whose name contains "keep" or "sakla" exactly where it is.
+# A "skip" rule protects files from all rules below it.
+[[rule]]
+name = "Keep marked files"
+sources = ["~/Downloads", "~/Desktop"]
+name_regex = "(?i)(keep|sakla)"
+action = "skip"
+
+# Invoices and receipts go to Documents, one folder per year.
+[[rule]]
+name = "Invoices"
+sources = ["~/Downloads"]
+kinds = ["documents"]
+name_regex = "(?i)(invoice|receipt|fatura|makbuz|dekont)"
+action = "move"
+destination = "~/Documents/Invoices/{year}"
+
+# Screenshots from the Desktop go into one folder per month.
+[[rule]]
+name = "Screenshots"
+sources = ["~/Desktop"]
+kinds = ["images"]
+name_regex = "(?i)^(screenshot|screen shot|ekran görüntüsü)"
+action = "move"
+destination = "~/Pictures/Screenshots/{year}-{month}"
+
+# Installers you downloaded more than 30 days ago go to the recycle bin.
+[[rule]]
+name = "Old installers"
+sources = ["~/Downloads"]
+kinds = ["installers"]
+older_than = "30d"
+action = "trash"
+
+# Very large videos are moved to an archive folder, keeping the name.
+[[rule]]
+name = "Big videos"
+sources = ["~/Downloads"]
+kinds = ["video"]
+size_min = "1GB"
+action = "move"
+destination = "~/Videos/From Downloads"
+on_conflict = "skip"
+
+# Everything else in Downloads that is older than two weeks is sorted by kind,
+# inside the Downloads folder itself (relative destination).
+[[rule]]
+name = "Sort the rest"
+sources = ["~/Downloads"]
+older_than = "2w"
+kinds = ["images", "documents", "archives", "audio", "video"]
+action = "move"
+destination = "Sorted/{kind}"
+
+# Example of a rename rule (disabled): prefix scanned PDFs with their date.
+[[rule]]
+name = "Date-stamp scans"
+enabled = false
+sources = ["~/Documents/Scans"]
+extensions = ["pdf"]
+name_glob = "scan*"
+action = "rename"
+rename_to = "{date}_{name}.{ext}"
