@@ -40,8 +40,7 @@ folder. The run and undo output is further down, in [Undo](#undo).
 
 ## Quick start
 
-There are no prebuilt binaries yet; they will appear on the Releases page once the first
-version is tagged. Building from source needs Rust 1.95 or newer:
+Prebuilt binaries for Linux, macOS and Windows are on the [Releases page](https://github.com/hytztrk-ux/neatly/releases). Building from source needs Rust 1.95 or newer:
 
 ```sh
 git clone https://github.com/hytztrk-ux/neatly

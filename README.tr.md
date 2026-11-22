@@ -42,8 +42,7 @@ Komut satırı çıktısı şimdilik yalnızca İngilizcedir.
 
 ## Hızlı başlangıç
 
-Henüz hazır derlenmiş program yok; ilk sürüm etiketlendiğinde Releases sayfasında
-yayımlanacak. Kaynaktan derlemek için Rust 1.95 veya üstü gerekir:
+Linux, macOS ve Windows için hazır derlenmiş dosyalar [Releases sayfasında](https://github.com/hytztrk-ux/neatly/releases). Kaynaktan derlemek için Rust 1.95 veya üstü gerekir:
 
 ```sh
 git clone https://github.com/hytztrk-ux/neatly
