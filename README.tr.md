@@ -264,3 +264,7 @@ Kabaca öncelik sırasıyla:
 ## Lisans
 
 MIT, bkz. [LICENSE](LICENSE).
+
+---
+
+<p align="center"><sub><a href="https://nexnexus.com">NEXNEXUS</a> bünyesinde geliştirilip sürdürülüyor.</sub></p>

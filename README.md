@@ -249,3 +249,7 @@ Roughly in order:
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+---
+
+<p align="center"><sub>Built and maintained at <a href="https://nexnexus.com">NEXNEXUS</a>.</sub></p>
